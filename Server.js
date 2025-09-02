@@ -32,7 +32,7 @@ const expenseSchema = new mongoose.Schema({
 const Expense = mongoose.model("Expense", expenseSchema);
 
 // Create Expense
-app.post("/", async (req, res) => {
+app.post("/post", async (req, res) => {
   try {
     const { title, amount } = req.body;
 
